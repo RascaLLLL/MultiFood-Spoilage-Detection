@@ -1,0 +1,148 @@
+PROMPT 3-----------
+Lanjutkan project Multi-Food Spoilage Detection menggunakan dataset hasil feature engineering pada tahap sebelumnya.
+
+Gunakan Python dan Scikit-learn.
+
+A. Data Preprocessing
+
+Gunakan tujuh fitur Machine Learning berikut:
+
+- mq135_adc
+- gas_change_from_start
+- gas_slope_per_hour
+- temp_air_c
+- humidity_pct
+- minutes_since_monitoring
+- food_type
+
+Gunakan label_quality_decline sebagai target klasifikasi.
+
+- Lakukan one-hot encoding pada food_type.
+- Gunakan StandardScaler untuk model Logistic Regression.
+- Gunakan Scikit-learn Pipeline dan ColumnTransformer.
+- Lakukan fit preprocessing hanya pada data training.
+- Gunakan timestamp, sequence_group, dan stage_original sebagai metadata, bukan fitur prediksi.
+
+B. Data Splitting
+
+- Periksa jumlah percobaan independen untuk setiap jenis makanan.
+- Jika terdapat cukup percobaan independen, gunakan grouped splitting berdasarkan identitas percobaan.
+- Jika hanya tersedia satu percobaan per makanan, gunakan pemisahan berdasarkan blok waktu sebagai evaluasi internal prototipe.
+- Berikan jarak waktu yang cukup pada batas training dan testing untuk mengurangi tumpang tindih riwayat fitur gas.
+- Periksa apakah kelas dan jenis makanan terwakili pada data yang digunakan.
+- Dokumentasikan keterbatasan evaluasi apabila tidak tersedia percobaan independen.
+- Hindari random splitting terhadap baris time-series yang saling berdekatan.
+
+C. Model Training
+
+Latih dan bandingkan tiga algoritma klasifikasi:
+
+1. Logistic Regression
+2. Decision Tree
+3. Random Forest
+
+Gunakan konfigurasi model yang wajar dan random_state=42 jika relevan.
+
+Lakukan juga eksperimen pembanding:
+
+- Model dengan fitur waktu dan jenis makanan.
+- Model dengan seluruh fitur, termasuk sensor gas.
+
+Tujuannya untuk mengetahui apakah sensor gas memberikan kontribusi terhadap hasil klasifikasi.
+
+Perhatikan ketidakseimbangan kelas dalam data training. Gunakan class_weight apabila diperlukan.
+
+Output yang diharapkan:
+- notebooks/03_preprocessing_splitting_training.ipynb
+- Pipeline untuk masing-masing algoritma.
+- Hasil prediksi setiap kandidat model.
+- Ringkasan konfigurasi training dan metode pembagian data.
+
+Pastikan seluruh proses dapat direproduksi dan tidak terjadi data leakage.
+
+Fokus pada training ketiga kandidat model. Evaluasi akhir, pemilihan model, dan deployment akan dilakukan pada tahap berikutnya.
+
+PROMPT 4---------------------------
+Selesaikan project Multi-Food Spoilage Detection berdasarkan seluruh hasil pengerjaan tahap sebelumnya.
+
+A. Model Evaluation
+
+Evaluasi Logistic Regression, Decision Tree, dan Random Forest menggunakan:
+
+- Accuracy
+- Precision
+- Recall
+- F1-score
+- Macro F1-score
+- Confusion Matrix
+
+Tampilkan:
+- Tabel perbandingan performa model.
+- Classification report.
+- Confusion matrix masing-masing model.
+- Evaluasi berdasarkan food_type apabila jumlah data memungkinkan.
+- Feature importance pada model berbasis tree.
+- Perbandingan model berbasis waktu dengan model yang menggunakan sensor gas.
+
+Tentukan model terbaik berdasarkan hasil evaluasi aktual, terutama kemampuannya mengenali kelas penurunan kualitas.
+
+Jelaskan alasan pemilihan model dan keterbatasan dataset. Apabila pengujian hanya menggunakan bagian dari percobaan yang sama, laporkan hasil sebagai evaluasi internal prototipe.
+
+B. Model Export
+
+- Simpan pipeline model terpilih menggunakan joblib.
+- Sertakan preprocessing dalam pipeline yang disimpan.
+- Pastikan model dapat dimuat kembali dan menghasilkan prediksi.
+- Simpan metadata berisi nama fitur, urutan input, satuan sensor, kategori makanan, dan definisi label.
+
+Output:
+- notebooks/04_model_evaluation.ipynb
+- models/food_spoilage_model.pkl
+- models/model_metadata.json
+
+C. Integrasi IoT dengan FastAPI
+
+Buat REST API sederhana menggunakan FastAPI.
+
+API menerima:
+- device_id
+- session_id
+- timestamp
+- mq135_adc
+- temp_air_c
+- humidity_pct
+- food_type
+
+Backend menghitung:
+- gas_change_from_start
+- gas_slope_per_hour
+- minutes_since_monitoring
+
+Gunakan riwayat pembacaan berdasarkan device_id dan session_id agar data antarpercobaan tidak tercampur.
+
+Jika riwayat satu jam belum tersedia, kembalikan status data belum cukup.
+
+Output prediksi:
+- Fresh atau indikasi pembusukan rendah.
+- Quality Decline atau indikasi penurunan kualitas.
+- Confidence score apabila didukung model.
+
+Buat endpoint untuk health check dan prediksi.
+
+Siapkan contoh integrasi yang memungkinkan ESP32 mengirim data sensor melalui HTTP dan menerima hasil prediksi untuk ditampilkan pada OLED serta mengaktifkan LED dan buzzer. Gunakan konfigurasi pin yang tersedia di project atau dokumentasikan pin yang masih perlu disesuaikan.
+
+Pastikan pembacaan MQ135 menggunakan skala sensor yang sesuai dengan dataset.
+
+Output yang diharapkan:
+- api/main.py
+- models/food_spoilage_model.pkl
+- models/model_metadata.json
+- firmware/esp32.ino
+- requirements.txt
+- README.md
+
+README harus menjelaskan langkah setup, training, menjalankan FastAPI, contoh request API, integrasi ESP32, dan keterbatasan sistem.
+
+Lakukan pengujian model dan API menggunakan data contoh yang valid.
+
+Sistem merupakan prototipe skrining indikasi penurunan kualitas makanan. Kemampuan mendeteksi pembusukan pada sampel baru dan menentukan keamanan konsumsi membutuhkan validasi independen.
