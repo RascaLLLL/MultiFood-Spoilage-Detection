@@ -1,0 +1,1025 @@
+mq135_adc,gas_change_from_start,gas_slope_per_hour,temp_air_c,humidity_pct,minutes_since_monitoring,food_type,spoilage_target,sequence_group,source_dataset,cycle_id,timestamp,stage
+313,15,204.82758620689654,33.4,82.4,63.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T10:33:00,Fresh
+321,23,17.586206896551722,33.5,82.2,68.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T10:38:00,Fresh
+321,23,12.413793103448276,33.5,82.1,73.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T10:43:00,Fresh
+322,24,18.620689655172413,33.6,81.8,78.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T10:48:00,Fresh
+330,32,43.44827586206897,33.6,82.0,83.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T10:53:00,Fresh
+326,28,40.3448275862069,33.6,81.9,88.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T10:58:00,Fresh
+322,24,32.06896551724138,33.6,81.4,93.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T11:03:00,Fresh
+314,16,25.862068965517242,33.6,81.6,98.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T11:08:00,Fresh
+323,25,26.315789473684212,33.6,81.2,103.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T11:13:00,Fresh
+321,23,100.0,33.6,81.5,108.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T11:18:00,Fresh
+317,19,12.857142857142858,33.6,81.8,114.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T11:24:00,Fresh
+321,23,8.571428571428571,33.6,81.7,119.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T11:29:00,Fresh
+320,22,-1.0714285714285714,33.6,81.7,124.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T11:34:00,Fresh
+322,24,1.0714285714285714,33.6,81.6,129.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T11:39:00,Fresh
+324,26,2.142857142857143,33.5,80.8,134.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T11:44:00,Fresh
+315,17,-16.07142857142857,33.6,81.3,139.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T11:49:00,Fresh
+325,27,-1.0714285714285714,33.7,81.2,144.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T11:54:00,Fresh
+322,24,0.0,33.7,81.1,149.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T11:59:00,Fresh
+327,29,13.928571428571429,33.7,81.3,154.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T12:04:00,Fresh
+324,26,1.0714285714285714,33.7,81.2,159.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T12:09:00,Fresh
+331,33,10.714285714285714,33.7,81.1,164.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T12:14:00,Fresh
+334,36,18.545454545454547,33.7,81.0,169.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T12:19:00,Fresh
+335,37,18.0,33.7,81.0,174.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T12:24:00,Fresh
+330,32,9.0,33.7,80.9,179.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T12:29:00,Fresh
+327,29,7.0,33.7,80.9,184.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T12:34:00,Fresh
+326,28,2.142857142857143,33.7,80.9,190.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T12:40:00,Fresh
+333,35,19.285714285714285,33.7,81.0,195.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T12:45:00,Fresh
+332,34,7.5,33.8,80.9,200.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T12:50:00,Fresh
+321,23,-1.0714285714285714,33.7,81.1,205.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T12:55:00,Fresh
+335,37,8.571428571428571,33.8,81.2,210.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T13:00:00,Fresh
+335,37,11.785714285714285,33.8,81.0,215.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T13:05:00,Fresh
+341,43,10.714285714285714,33.8,80.8,220.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T13:10:00,Fresh
+351,53,18.214285714285715,33.8,81.3,225.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T13:15:00,Fresh
+346,48,11.785714285714285,33.9,81.3,230.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T13:20:00,Fresh
+348,50,19.285714285714285,33.9,81.3,235.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T13:25:00,Fresh
+352,54,26.785714285714285,33.9,81.1,240.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T13:30:00,Fresh
+349,51,25.090909090909093,33.9,81.0,245.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T13:35:00,Fresh
+325,27,-1.0,33.9,77.8,250.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T13:40:00,Fresh
+336,38,3.0,33.5,81.4,255.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T13:45:00,Fresh
+340,42,8.0,33.7,80.8,260.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T13:50:00,Fresh
+342,44,21.0,33.8,80.3,265.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T13:55:00,Fresh
+345,47,10.714285714285714,33.9,80.2,271.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T14:01:00,Fresh
+350,52,9.642857142857142,33.9,80.3,276.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T14:06:00,Fresh
+354,56,3.2142857142857144,33.9,80.0,281.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T14:11:00,Fresh
+358,60,12.857142857142858,33.9,80.0,286.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T14:16:00,Fresh
+358,60,10.714285714285714,34.0,79.8,291.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T14:21:00,Fresh
+370,72,19.285714285714285,34.0,80.0,296.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T14:26:00,Fresh
+376,78,28.928571428571427,34.0,79.9,301.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T14:31:00,Fresh
+384,86,63.214285714285715,34.0,79.4,306.0,ayam,0,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T14:36:00,Fresh
+390,92,57.857142857142854,34.1,79.7,311.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T14:41:00,Early Spoilage
+395,97,58.92857142857143,34.1,79.9,316.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T14:46:00,Early Spoilage
+409,111,71.78571428571428,34.1,79.8,321.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T14:51:00,Early Spoilage
+416,118,77.45454545454545,34.2,79.7,326.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T14:56:00,Early Spoilage
+434,136,89.0,34.2,79.7,331.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T15:01:00,Early Spoilage
+432,134,82.0,34.2,79.8,336.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T15:06:00,Early Spoilage
+451,153,97.0,34.2,79.7,341.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T15:11:00,Early Spoilage
+473,175,115.0,34.2,79.1,346.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T15:16:00,Early Spoilage
+486,188,124.28571428571428,34.2,79.5,352.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T15:22:00,Early Spoilage
+490,192,122.14285714285714,34.2,79.4,357.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T15:27:00,Early Spoilage
+491,193,114.64285714285714,34.3,78.4,362.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T15:32:00,Early Spoilage
+499,201,116.78571428571428,34.3,78.3,367.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T15:37:00,Early Spoilage
+536,238,151.07142857142856,34.3,78.5,372.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T15:42:00,Early Spoilage
+560,262,161.78571428571428,34.4,78.4,377.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T15:47:00,Early Spoilage
+579,281,174.64285714285714,34.4,79.0,382.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T15:52:00,Early Spoilage
+590,292,167.14285714285714,34.4,78.6,387.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T15:57:00,Early Spoilage
+608,310,188.57142857142856,34.5,78.1,392.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T16:02:00,Early Spoilage
+594,296,153.21428571428572,34.5,77.7,397.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T16:07:00,Early Spoilage
+630,332,168.21428571428572,34.5,77.7,402.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T16:12:00,Early Spoilage
+652,354,181.0909090909091,34.4,77.5,407.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T16:17:00,Early Spoilage
+671,373,185.0,34.5,78.1,412.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T16:22:00,Early Spoilage
+690,392,200.0,34.5,78.1,417.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T16:27:00,Early Spoilage
+706,408,215.0,34.5,78.1,422.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T16:32:00,Early Spoilage
+713,415,214.0,34.5,77.4,427.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T16:37:00,Early Spoilage
+739,441,203.0,34.6,77.9,432.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T16:42:00,Early Spoilage
+719,421,159.0,34.6,76.9,437.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T16:47:00,Early Spoilage
+751,453,172.5,34.6,77.4,443.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T16:53:00,Early Spoilage
+724,426,124.28571428571428,34.6,77.0,448.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T16:58:00,Early Spoilage
+778,480,197.14285714285714,34.6,77.7,453.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T17:03:00,Early Spoilage
+802,504,184.28571428571428,34.6,77.4,458.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T17:08:00,Early Spoilage
+738,440,92.14285714285714,34.6,76.3,463.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T17:13:00,Early Spoilage
+759,461,94.28571428571428,34.6,76.4,468.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T17:18:00,Early Spoilage
+775,477,91.07142857142857,34.6,77.1,473.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T17:23:00,Early Spoilage
+767,469,65.35714285714286,34.6,76.3,478.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T17:28:00,Early Spoilage
+767,469,57.857142857142854,34.6,76.9,483.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T17:33:00,Early Spoilage
+784,486,48.214285714285715,34.6,76.8,488.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T17:38:00,Early Spoilage
+743,445,25.714285714285715,34.6,76.9,493.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T17:43:00,Early Spoilage
+851,553,109.0909090909091,34.6,77.4,498.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T17:48:00,Early Spoilage
+875,577,124.0,34.7,77.5,503.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T17:53:00,Early Spoilage
+898,600,174.0,34.7,77.3,508.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T17:58:00,Early Spoilage
+938,640,160.0,34.7,77.2,513.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T18:03:00,Early Spoilage
+921,623,119.0,34.7,77.5,518.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T18:08:00,Early Spoilage
+939,641,201.0,34.8,77.4,523.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T18:13:00,Early Spoilage
+967,669,205.71428571428572,34.8,77.4,529.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T18:19:00,Early Spoilage
+991,693,240.0,34.8,77.4,534.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T18:24:00,Early Spoilage
+977,679,225.0,34.8,77.4,539.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T18:29:00,Early Spoilage
+1001,703,232.5,34.8,77.2,544.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T18:34:00,Early Spoilage
+1011,713,287.1428571428571,34.9,77.6,549.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T18:39:00,Early Spoilage
+816,518,-37.5,34.6,76.2,554.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T18:44:00,Early Spoilage
+1021,723,156.42857142857142,34.7,77.5,559.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T18:49:00,Early Spoilage
+1076,778,190.71428571428572,34.8,77.3,564.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T18:54:00,Early Spoilage
+1122,824,197.14285714285714,34.8,77.2,569.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T18:59:00,Early Spoilage
+1113,815,205.71428571428572,34.9,77.2,574.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T19:04:00,Early Spoilage
+1104,806,176.78571428571428,34.9,77.4,579.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T19:09:00,Early Spoilage
+1125,827,172.36363636363637,34.9,77.3,584.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T19:14:00,Early Spoilage
+1147,849,180.0,34.9,77.3,589.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T19:19:00,Early Spoilage
+1168,870,177.0,34.9,77.3,594.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T19:24:00,Early Spoilage
+1178,880,201.0,34.9,77.2,599.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T19:29:00,Early Spoilage
+1170,872,169.0,34.9,77.3,604.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T19:34:00,Early Spoilage
+1185,887,395.35714285714283,35.0,77.4,610.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T19:40:00,Early Spoilage
+1328,1030,328.92857142857144,35.0,77.6,615.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T19:45:00,Early Spoilage
+1297,999,236.78571428571428,35.0,77.7,620.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T19:50:00,Early Spoilage
+1238,940,124.28571428571428,35.0,77.7,625.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T19:55:00,Early Spoilage
+1253,955,150.0,35.0,77.5,630.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T20:00:00,Early Spoilage
+873,575,-247.5,34.8,76.0,635.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T20:05:00,Early Spoilage
+1104,806,-22.5,34.7,77.6,640.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T20:10:00,Early Spoilage
+1139,841,-8.571428571428571,34.9,77.4,645.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T20:15:00,Early Spoilage
+1206,908,40.714285714285715,34.9,77.4,650.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T20:20:00,Early Spoilage
+1200,902,23.57142857142857,34.9,77.4,655.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T20:25:00,Early Spoilage
+1185,887,16.07142857142857,34.9,77.5,660.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T20:30:00,Early Spoilage
+1203,905,19.636363636363637,35.0,77.5,665.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T20:35:00,Early Spoilage
+1213,915,28.0,35.0,77.5,670.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T20:40:00,Early Spoilage
+1243,945,-85.0,35.0,77.5,675.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T20:45:00,Early Spoilage
+1238,940,-59.0,35.0,77.6,680.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T20:50:00,Early Spoilage
+1228,930,-10.0,35.0,77.6,685.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T20:55:00,Early Spoilage
+1216,918,367.5,35.0,77.6,691.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T21:01:00,Early Spoilage
+1237,939,142.5,35.0,77.7,696.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T21:06:00,Early Spoilage
+1200,902,-6.428571428571429,35.0,76.9,706.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T21:16:00,Early Spoilage
+1211,913,11.785714285714285,34.9,77.5,711.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T21:21:00,Early Spoilage
+1232,934,31.07142857142857,34.9,77.7,721.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T21:31:00,Early Spoilage
+1238,940,26.315789473684212,34.9,77.7,727.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T21:37:00,Early Spoilage
+1252,954,9.473684210526317,34.9,77.8,732.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T21:42:00,Early Spoilage
+1269,971,32.631578947368425,34.9,78.0,737.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T21:47:00,Early Spoilage
+1297,999,72.63157894736842,34.9,77.9,742.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T21:52:00,Early Spoilage
+1296,998,85.71428571428571,34.8,78.2,747.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T21:57:00,Early Spoilage
+1296,998,63.214285714285715,34.9,78.7,752.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T22:02:00,Early Spoilage
+1298,1000,115.29411764705883,35.0,78.7,757.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T22:07:00,Early Spoilage
+1298,1000,105.0,35.1,78.7,762.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T22:12:00,Early Spoilage
+1306,1008,101.78571428571428,35.1,78.8,767.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T22:17:00,Early Spoilage
+1351,1053,140.0,35.2,78.9,772.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T22:22:00,Early Spoilage
+1327,1029,101.78571428571428,35.1,78.8,777.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T22:27:00,Early Spoilage
+1511,1213,297.8181818181818,35.1,79.0,782.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T22:32:00,Early Spoilage
+1504,1206,266.0,35.1,79.0,787.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T22:37:00,Early Spoilage
+1535,1237,283.0,35.1,79.1,792.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T22:42:00,Early Spoilage
+1505,1207,236.0,35.2,79.1,797.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T22:47:00,Early Spoilage
+1504,1206,222.85714285714286,35.2,79.2,803.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T22:53:00,Spoiled
+1535,1237,256.07142857142856,35.2,79.2,808.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T22:58:00,Spoiled
+1488,1190,203.57142857142856,35.2,79.3,813.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T23:03:00,Spoiled
+1515,1217,232.5,35.2,79.5,818.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T23:08:00,Spoiled
+1554,1256,265.7142857142857,35.2,79.4,823.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T23:13:00,Spoiled
+1584,1286,249.64285714285714,35.2,79.5,828.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T23:18:00,Spoiled
+1535,1237,222.85714285714286,35.2,79.7,833.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T23:23:00,Spoiled
+1521,1223,10.714285714285714,35.2,79.5,838.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T23:28:00,Spoiled
+1525,1227,22.5,35.2,79.7,843.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T23:33:00,Spoiled
+1506,1208,-31.07142857142857,35.2,79.7,848.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T23:38:00,Spoiled
+1532,1234,28.928571428571427,35.2,79.6,853.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T23:43:00,Spoiled
+1633,1335,140.72727272727272,35.2,80.0,858.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T23:48:00,Spoiled
+1613,1315,109.0,35.2,80.0,863.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T23:53:00,Spoiled
+1456,1158,-79.0,35.3,79.8,868.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-14T23:58:00,Spoiled
+1497,1199,9.0,35.2,79.7,873.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T00:03:00,Spoiled
+1571,1273,56.0,35.2,80.0,878.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T00:08:00,Spoiled
+1535,1237,-52.5,35.2,80.0,884.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T00:14:00,Spoiled
+1520,1222,-16.07142857142857,35.2,79.9,889.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T00:19:00,Spoiled
+1503,1205,-19.285714285714285,35.2,80.0,894.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T00:24:00,Spoiled
+1490,1192,-37.5,35.2,80.2,899.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T00:29:00,Spoiled
+1495,1197,-11.785714285714285,35.3,80.1,904.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T00:34:00,Spoiled
+1456,1158,-81.42857142857143,35.2,79.9,909.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T00:39:00,Spoiled
+1460,1162,-185.35714285714286,35.2,80.0,914.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T00:44:00,Spoiled
+1448,1150,-176.78571428571428,35.2,80.1,919.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T00:49:00,Spoiled
+1424,1126,-34.285714285714285,35.2,80.1,924.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T00:54:00,Spoiled
+1426,1128,-155.35714285714286,35.2,80.4,934.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T01:04:00,Spoiled
+1422,1124,-123.27272727272728,35.2,80.5,939.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T01:09:00,Spoiled
+1396,1098,-139.0,35.2,80.4,944.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T01:14:00,Spoiled
+1404,1106,-116.0,35.2,80.5,949.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T01:19:00,Spoiled
+1456,1158,-47.0,35.2,80.5,954.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T01:24:00,Spoiled
+1497,1199,2.142857142857143,35.2,80.6,960.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T01:30:00,Spoiled
+1518,1220,66.42857142857143,35.2,80.6,965.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T01:35:00,Spoiled
+1461,1163,1.0714285714285714,35.2,80.6,970.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T01:40:00,Spoiled
+1424,1126,-25.714285714285715,35.2,80.3,975.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T01:45:00,Spoiled
+1398,1100,-27.857142857142858,35.2,80.6,980.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T01:50:00,Spoiled
+1408,1110,-21.176470588235293,35.2,80.8,985.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T01:55:00,Spoiled
+1411,1113,-16.07142857142857,35.2,80.6,990.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T02:00:00,Spoiled
+1406,1108,-17.142857142857142,35.2,80.6,995.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T02:05:00,Spoiled
+1477,1179,86.78571428571428,35.1,80.7,1000.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T02:10:00,Spoiled
+1462,1164,62.14285714285714,35.1,80.7,1005.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T02:15:00,Spoiled
+1486,1188,32.14285714285714,35.1,80.7,1010.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T02:20:00,Spoiled
+1477,1179,-21.81818181818182,35.1,80.9,1015.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T02:25:00,Spoiled
+1433,1135,-64.0,35.1,80.8,1020.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T02:30:00,Spoiled
+1377,1079,-141.0,35.1,80.7,1025.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T02:35:00,Spoiled
+1357,1059,-104.0,35.1,80.7,1030.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T02:40:00,Spoiled
+1373,1075,-51.0,35.1,80.7,1035.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T02:45:00,Spoiled
+1330,1032,-83.57142857142857,35.1,80.7,1041.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T02:51:00,Spoiled
+1346,1048,-69.64285714285714,35.0,80.8,1046.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T02:56:00,Spoiled
+1360,1062,-49.285714285714285,35.0,80.4,1051.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T03:01:00,Spoiled
+1353,1055,-132.85714285714286,35.0,80.7,1056.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T03:06:00,Spoiled
+1391,1093,-76.07142857142857,35.0,80.6,1061.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T03:11:00,Spoiled
+1649,1351,174.64285714285714,35.0,80.3,1066.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T03:16:00,Spoiled
+1483,1185,6.428571428571429,35.0,80.6,1071.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T03:21:00,Spoiled
+1363,1065,-75.0,34.9,80.5,1076.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T03:26:00,Spoiled
+1435,1137,62.14285714285714,34.9,80.4,1081.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T03:31:00,Spoiled
+1429,1131,77.14285714285714,34.9,80.3,1086.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T03:36:00,Spoiled
+1425,1127,55.714285714285715,34.9,80.0,1091.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T03:41:00,Spoiled
+1398,1100,74.18181818181819,34.9,80.3,1096.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T03:46:00,Spoiled
+1412,1114,82.0,34.9,80.0,1101.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T03:51:00,Spoiled
+1376,1078,30.0,34.9,79.8,1106.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T03:56:00,Spoiled
+1331,1033,-29.0,34.9,80.0,1111.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T04:01:00,Spoiled
+1327,1029,-26.0,34.9,79.9,1116.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T04:06:00,Spoiled
+1315,1017,-357.85714285714283,34.9,79.9,1122.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T04:12:00,Spoiled
+1329,1031,-165.0,34.9,79.9,1127.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T04:17:00,Spoiled
+1313,1015,-53.57142857142857,34.9,79.7,1132.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T04:22:00,Spoiled
+1394,1096,-43.92857142857143,34.8,79.9,1137.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T04:27:00,Spoiled
+1358,1060,-76.07142857142857,34.8,79.6,1142.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T04:32:00,Spoiled
+1494,1196,73.92857142857143,34.8,79.7,1147.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T04:37:00,Spoiled
+1457,1159,63.214285714285715,34.8,79.8,1152.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T04:42:00,Spoiled
+1483,1185,76.07142857142857,34.8,79.7,1157.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T04:47:00,Spoiled
+1472,1174,102.85714285714286,34.8,79.8,1162.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T04:52:00,Spoiled
+1449,1151,126.42857142857143,34.8,79.4,1167.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T04:57:00,Spoiled
+1387,1089,64.28571428571428,34.8,80.0,1172.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T05:02:00,Spoiled
+1456,1158,153.8181818181818,34.8,79.7,1177.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T05:07:00,Spoiled
+1479,1181,164.0,34.8,79.8,1182.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T05:12:00,Spoiled
+1503,1205,174.0,34.8,79.8,1187.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T05:17:00,Spoiled
+1533,1235,220.0,34.8,79.7,1192.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T05:22:00,Spoiled
+1626,1328,232.0,34.7,79.9,1197.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T05:27:00,Spoiled
+1485,1187,127.0,34.8,80.0,1202.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T05:32:00,Spoiled
+1617,1319,171.42857142857142,34.7,79.8,1208.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T05:38:00,Spoiled
+1590,1292,114.64285714285714,34.7,79.8,1213.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T05:43:00,Spoiled
+1467,1169,-5.357142857142857,34.7,79.6,1218.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T05:48:00,Spoiled
+1680,1382,247.5,34.7,79.8,1223.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T05:53:00,Spoiled
+1562,1264,187.5,34.7,79.5,1228.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T05:58:00,Spoiled
+1487,1189,33.214285714285715,34.7,79.7,1233.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T06:03:00,Spoiled
+1501,1203,23.57142857142857,34.7,79.4,1238.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T06:08:00,Spoiled
+1488,1190,-16.07142857142857,34.5,79.2,1243.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T06:13:00,Spoiled
+1598,1300,69.64285714285714,34.4,79.3,1248.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T06:18:00,Spoiled
+1558,1260,-72.85714285714286,34.3,79.8,1253.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T06:23:00,Spoiled
+1527,1229,45.0,34.3,79.8,1258.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T06:28:00,Spoiled
+1435,1137,-198.54545454545456,34.3,79.9,1263.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T06:33:00,Spoiled
+1631,1333,14.0,34.3,80.2,1268.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T06:38:00,Spoiled
+1566,1268,-24.0,34.2,80.2,1273.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T06:43:00,Spoiled
+1558,1260,91.0,34.2,80.4,1278.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T06:48:00,Spoiled
+1834,1536,154.0,34.2,80.6,1283.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T06:53:00,Late Spoilage
+1798,1500,333.2142857142857,34.1,80.3,1289.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T06:59:00,Late Spoilage
+1691,1393,203.57142857142856,34.2,80.5,1294.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T07:04:00,Late Spoilage
+1865,1567,403.92857142857144,34.2,80.3,1299.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T07:09:00,Late Spoilage
+1694,1396,102.85714285714286,34.2,80.0,1304.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T07:14:00,Late Spoilage
+1615,1317,61.07142857142857,34.2,80.6,1309.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T07:19:00,Late Spoilage
+1646,1348,127.5,34.1,80.5,1314.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T07:24:00,Late Spoilage
+1904,1606,502.5,34.1,80.3,1319.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T07:29:00,Late Spoilage
+1758,1460,136.07142857142856,34.1,80.6,1324.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T07:34:00,Late Spoilage
+1669,1371,110.35714285714286,34.1,80.8,1329.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T07:39:00,Late Spoilage
+1744,1446,199.28571428571428,34.1,81.3,1334.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T07:44:00,Late Spoilage
+1725,1427,-116.78571428571428,34.2,81.2,1339.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T07:49:00,Late Spoilage
+1979,1681,197.45454545454547,34.3,81.2,1344.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T07:54:00,Late Spoilage
+1831,1533,33.0,34.3,81.3,1349.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T07:59:00,Late Spoilage
+1821,1523,130.0,34.3,81.3,1354.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T08:04:00,Late Spoilage
+1520,1222,-345.0,34.2,81.1,1359.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T08:09:00,Late Spoilage
+1669,1371,-25.0,34.2,81.3,1364.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T08:14:00,Late Spoilage
+1921,1623,306.0,34.3,81.4,1369.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T08:19:00,Late Spoilage
+1725,1427,79.0,34.4,81.4,1374.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T08:24:00,Late Spoilage
+1776,1478,19.285714285714285,34.4,81.3,1380.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T08:30:00,Late Spoilage
+1779,1481,117.85714285714286,34.4,81.4,1385.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T08:35:00,Late Spoilage
+1910,1612,177.85714285714286,34.4,81.3,1390.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T08:40:00,Late Spoilage
+1818,1520,99.64285714285714,34.4,81.0,1395.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T08:45:00,Late Spoilage
+1803,1505,-188.57142857142856,34.4,81.0,1400.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T08:50:00,Late Spoilage
+1796,1498,-37.5,34.3,80.7,1405.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T08:55:00,Late Spoilage
+1759,1461,-66.42857142857143,34.3,80.8,1410.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T09:00:00,Late Spoilage
+1747,1449,243.21428571428572,34.3,81.1,1415.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T09:05:00,Late Spoilage
+1749,1451,85.71428571428571,34.3,80.9,1420.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T09:10:00,Late Spoilage
+1999,1701,83.57142857142857,34.3,81.0,1425.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T09:15:00,Late Spoilage
+1856,1558,140.35714285714286,34.3,81.5,1430.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T09:20:00,Late Spoilage
+1817,1519,44.72727272727273,34.3,81.3,1435.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T09:25:00,Late Spoilage
+1801,1503,25.0,34.3,81.1,1440.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T09:30:00,Late Spoilage
+1798,1500,19.0,34.3,80.9,1445.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T09:35:00,Late Spoilage
+1809,1511,-101.0,34.3,81.0,1450.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T09:40:00,Late Spoilage
+1751,1453,-67.0,34.3,80.9,1455.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T09:45:00,Late Spoilage
+2736,2438,933.0,34.4,80.9,1460.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T09:50:00,Late Spoilage
+2030,1732,290.35714285714283,34.4,81.0,1466.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T09:56:00,Late Spoilage
+1799,1501,55.714285714285715,34.4,80.9,1471.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T10:01:00,Late Spoilage
+1786,1488,39.64285714285714,34.4,80.7,1476.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T10:06:00,Late Spoilage
+1825,1527,-186.42857142857142,34.5,80.7,1481.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T10:11:00,Late Spoilage
+1834,1536,-23.57142857142857,34.5,80.7,1486.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T10:16:00,Late Spoilage
+1813,1515,-4.285714285714286,34.5,80.7,1491.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T10:21:00,Late Spoilage
+2079,1781,297.85714285714283,34.5,80.7,1496.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T10:26:00,Late Spoilage
+1857,1559,63.214285714285715,34.5,80.4,1501.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T10:31:00,Late Spoilage
+1776,1478,-35.357142857142854,34.5,80.3,1506.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T10:36:00,Late Spoilage
+1814,1516,67.5,34.5,78.9,1511.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T10:41:00,Late Spoilage
+1686,1388,-1125.0,34.5,78.0,1516.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T10:46:00,Late Spoilage
+1705,1407,-354.54545454545456,34.5,78.1,1521.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T10:51:00,Late Spoilage
+1810,1512,-220.0,34.5,79.7,1526.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T10:56:00,Late Spoilage
+1843,1545,44.0,34.6,79.6,1531.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T11:01:00,Late Spoilage
+1872,1574,86.0,34.6,79.6,1536.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T11:06:00,Late Spoilage
+1744,1446,-73.92857142857143,34.6,77.5,1547.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T11:17:00,Late Spoilage
+1651,1353,-458.57142857142856,34.6,77.3,1552.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T11:22:00,Late Spoilage
+1847,1549,-10.714285714285714,34.7,77.1,1557.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T11:27:00,Late Spoilage
+1638,1340,-147.85714285714286,34.7,76.3,1562.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T11:32:00,Late Spoilage
+1573,1275,-258.2142857142857,34.7,76.1,1567.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T11:37:00,Late Spoilage
+1585,1287,-108.21428571428571,34.8,76.3,1572.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T11:42:00,Late Spoilage
+1607,1309,-105.0,34.8,76.1,1577.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T11:47:00,Late Spoilage
+1659,1361,-161.78571428571428,34.8,76.5,1582.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T11:52:00,Late Spoilage
+2082,1784,256.07142857142856,34.9,75.6,1587.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T11:57:00,Late Spoilage
+1672,1374,-214.28571428571428,34.9,75.3,1592.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T12:02:00,Late Spoilage
+1583,1285,-193.2,34.9,75.1,1597.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T12:07:00,Late Spoilage
+1666,1368,-85.0909090909091,34.9,75.9,1602.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T12:12:00,Late Spoilage
+1634,1336,-110.0,34.9,75.1,1607.0,ayam,1,ayam/meat_final_labelled_dataset.csv/cycle_1,meat_final_labelled_dataset.csv,1,2025-09-15T12:17:00,Late Spoilage
+380,25,46.07142857142857,34.7,63.2,61.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T10:52:00,Fresh
+382,27,49.285714285714285,34.7,62.5,66.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T10:57:00,Fresh
+383,28,46.07142857142857,34.7,62.6,71.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T11:02:00,Fresh
+374,19,24.0,34.8,62.6,76.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T11:07:00,Fresh
+392,37,40.0,34.8,62.6,81.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T11:12:00,Fresh
+400,45,47.0,34.8,62.5,86.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T11:17:00,Fresh
+418,63,59.0,34.8,62.9,91.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T11:22:00,Fresh
+459,104,102.0,34.8,62.8,96.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T11:27:00,Fresh
+432,77,78.0,34.8,63.0,101.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T11:32:00,Fresh
+432,77,69.0,34.9,62.6,106.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T11:37:00,Fresh
+433,78,62.0,34.9,62.8,111.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T11:42:00,Fresh
+432,77,55.0,34.9,62.4,116.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T11:47:00,Fresh
+499,144,119.0,34.9,62.4,121.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T11:52:00,Fresh
+498,143,116.0,34.9,62.6,126.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T11:57:00,Fresh
+511,156,128.0,35.0,62.6,131.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T12:02:00,Fresh
+676,321,302.0,35.0,62.8,136.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T12:07:00,Fresh
+684,329,292.0,35.0,62.8,141.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T12:12:00,Fresh
+687,332,287.0,35.0,62.9,146.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T12:17:00,Fresh
+590,235,172.0,35.1,62.8,151.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T12:22:00,Fresh
+599,244,140.0,35.1,62.6,156.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T12:27:00,Fresh
+631,276,199.0,35.1,62.6,161.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T12:32:00,Fresh
+670,315,253.92857142857142,35.1,62.6,167.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T12:38:00,Fresh
+676,321,261.42857142857144,35.1,62.7,172.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T12:43:00,Fresh
+683,328,197.14285714285714,35.1,62.8,177.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T12:48:00,Fresh
+688,333,203.57142857142856,35.1,62.9,182.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T12:53:00,Fresh
+694,339,196.07142857142856,35.1,63.0,187.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T12:58:00,Fresh
+694,339,19.285714285714285,35.1,63.2,192.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T13:03:00,Fresh
+684,329,0.0,35.2,64.7,197.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T13:08:00,Fresh
+689,334,2.142857142857143,35.2,65.8,202.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T13:13:00,Fresh
+612,257,23.57142857142857,35.2,66.5,207.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T13:18:00,Fresh
+624,269,26.785714285714285,35.2,66.6,212.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T13:23:00,Fresh
+631,276,0.0,35.1,66.0,217.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T13:28:00,Fresh
+720,365,54.54545454545455,35.0,65.9,222.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T13:33:00,Fresh
+389,34,-301.07142857142856,34.7,65.5,223.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T13:34:00,Fresh
+460,105,-231.42857142857142,34.9,65.6,228.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T13:39:00,Fresh
+451,96,-248.57142857142856,35.0,65.3,233.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T13:44:00,Fresh
+446,91,-259.2857142857143,35.1,64.6,238.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T13:49:00,Fresh
+444,89,-267.85714285714283,35.1,64.3,243.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T13:54:00,Fresh
+438,83,-274.2857142857143,35.1,64.4,248.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T13:59:00,Fresh
+435,80,-266.7857142857143,35.1,64.2,253.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T14:04:00,Fresh
+446,91,-260.35714285714283,35.1,64.3,258.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T14:09:00,Fresh
+438,83,-186.42857142857142,35.2,64.2,263.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T14:14:00,Fresh
+448,93,-188.57142857142856,35.2,64.1,268.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T14:19:00,Fresh
+445,90,-199.28571428571428,35.2,63.8,273.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T14:24:00,Fresh
+446,91,-293.57142857142856,35.2,63.6,278.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T14:29:00,Fresh
+449,94,60.0,35.2,63.1,283.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T14:34:00,Fresh
+448,93,-12.0,35.2,63.2,288.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T14:39:00,Fresh
+448,93,-3.0,35.2,63.3,293.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T14:44:00,Fresh
+448,93,2.0,35.2,63.2,298.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T14:49:00,Fresh
+447,92,3.0,35.3,63.2,303.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T14:54:00,Fresh
+449,94,11.0,35.3,63.0,308.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T14:59:00,Fresh
+449,94,14.0,35.3,62.9,313.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T15:04:00,Fresh
+445,90,-1.0,35.3,62.7,318.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T15:09:00,Fresh
+448,93,10.0,35.3,62.8,323.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T15:14:00,Fresh
+466,111,18.0,35.4,63.3,328.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T15:19:00,Fresh
+459,104,14.0,35.5,62.1,333.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T15:24:00,Fresh
+459,104,13.0,35.4,62.5,338.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T15:29:00,Fresh
+464,109,15.0,35.5,62.6,343.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T15:34:00,Fresh
+487,132,39.0,35.5,62.2,348.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T15:39:00,Fresh
+494,139,49.285714285714285,35.5,62.4,354.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T15:45:00,Fresh
+489,134,45.0,35.5,62.3,359.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T15:50:00,Fresh
+495,140,49.285714285714285,35.5,62.2,364.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T15:55:00,Fresh
+496,141,50.357142857142854,35.6,62.1,369.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T16:00:00,Fresh
+495,140,53.57142857142857,35.6,62.2,374.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T16:05:00,Fresh
+495,140,50.357142857142854,35.6,62.0,379.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T16:10:00,Fresh
+494,139,30.0,35.6,62.0,384.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T16:15:00,Fresh
+491,136,34.285714285714285,35.6,62.0,389.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T16:20:00,Fresh
+482,127,24.642857142857142,35.7,61.8,394.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T16:25:00,Fresh
+495,140,33.214285714285715,35.7,62.0,399.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T16:30:00,Fresh
+496,141,9.642857142857142,35.7,61.8,404.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T16:35:00,Fresh
+511,156,18.545454545454547,35.7,61.7,409.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T16:40:00,Fresh
+496,141,2.0,35.7,61.7,414.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T16:45:00,Fresh
+511,156,22.0,35.8,61.7,419.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T16:50:00,Fresh
+524,169,29.0,35.8,61.6,424.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T16:55:00,Fresh
+535,180,39.0,35.8,61.5,429.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T17:00:00,Fresh
+532,177,37.0,35.8,61.5,434.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T17:05:00,Fresh
+532,177,37.0,35.8,61.7,439.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T17:10:00,Fresh
+537,182,43.0,35.8,61.6,444.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T17:15:00,Fresh
+541,186,50.0,35.9,61.6,449.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T17:20:00,Fresh
+528,173,46.0,35.9,61.6,454.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T17:25:00,Fresh
+543,188,48.0,35.9,61.6,459.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T17:30:00,Fresh
+563,208,67.0,35.9,61.8,464.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T17:35:00,Fresh
+595,240,84.0,35.9,61.8,469.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T17:40:00,Fresh
+624,269,128.0,36.0,61.9,474.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T17:45:00,Fresh
+637,282,126.0,36.0,61.6,479.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T17:50:00,Fresh
+624,269,100.0,36.0,62.2,484.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T17:55:00,Fresh
+624,269,89.0,36.0,61.7,489.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T18:00:00,Fresh
+622,267,90.0,36.0,61.6,494.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T18:05:00,Fresh
+641,286,109.0,36.0,62.0,499.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T18:10:00,Fresh
+656,301,119.0,36.1,62.4,504.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T18:15:00,Fresh
+661,306,120.0,36.1,61.8,509.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T18:20:00,Fresh
+623,268,64.28571428571428,36.0,61.6,520.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T18:31:00,Fresh
+581,226,-15.0,35.8,61.9,525.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T18:36:00,Fresh
+586,231,-40.714285714285715,35.8,61.9,530.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T18:41:00,Fresh
+491,136,-156.42857142857142,35.8,62.4,535.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T18:46:00,Fresh
+496,141,-137.14285714285714,35.8,62.5,540.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T18:51:00,Fresh
+502,147,-130.71428571428572,35.8,62.6,545.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T18:56:00,Fresh
+530,175,-98.57142857142857,35.9,62.6,550.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T19:01:00,Fresh
+539,184,-109.28571428571428,35.9,62.7,555.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T19:06:00,Fresh
+560,205,-102.85714285714286,35.9,63.1,560.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T19:11:00,Fresh
+563,208,-105.0,35.8,62.8,565.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T19:16:00,Fresh
+576,221,-56.4,35.8,62.3,570.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T19:21:00,Fresh
+576,221,-51.27272727272727,35.8,62.6,575.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T19:26:00,Fresh
+583,228,-40.0,35.8,62.4,580.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T19:31:00,Fresh
+578,223,-3.0,35.8,62.1,585.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T19:36:00,Fresh
+604,249,18.0,35.8,62.3,590.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T19:41:00,Fresh
+614,259,123.0,35.8,62.0,595.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T19:46:00,Fresh
+605,250,109.0,35.8,62.0,600.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T19:51:00,Fresh
+605,250,103.0,35.8,62.0,605.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T19:56:00,Fresh
+601,246,71.0,35.9,62.0,610.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T20:01:00,Fresh
+592,237,53.0,35.9,61.8,615.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T20:06:00,Fresh
+592,237,32.0,35.9,61.9,620.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T20:11:00,Fresh
+592,237,29.0,35.9,62.0,625.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T20:16:00,Fresh
+586,231,10.0,35.9,61.6,630.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T20:21:00,Fresh
+570,215,-6.0,35.8,61.7,635.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T20:26:00,Fresh
+560,205,-23.0,35.7,61.1,640.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T20:31:00,Fresh
+549,194,-29.0,35.7,61.7,645.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T20:36:00,Fresh
+562,207,-42.0,35.8,61.8,650.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T20:41:00,Fresh
+566,211,-48.0,35.8,61.8,655.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T20:46:00,Fresh
+563,208,-42.0,35.8,61.7,660.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T20:51:00,Fresh
+567,212,-38.0,35.8,61.8,665.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T20:56:00,Fresh
+576,221,-17.142857142857142,35.9,61.9,671.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T21:02:00,Fresh
+561,206,-33.214285714285715,35.8,61.6,676.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T21:07:00,Fresh
+574,219,-19.285714285714285,35.9,61.6,681.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T21:12:00,Fresh
+563,208,-24.642857142857142,35.9,61.7,686.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T21:17:00,Fresh
+563,208,-7.5,35.9,61.5,691.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T21:22:00,Fresh
+559,204,-1.0714285714285714,35.9,60.9,696.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T21:27:00,Fresh
+547,192,-2.142857142857143,35.9,61.2,701.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T21:32:00,Fresh
+560,205,-2.142857142857143,35.9,61.3,706.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T21:37:00,Fresh
+566,211,0.0,35.9,61.5,711.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T21:42:00,Fresh
+575,220,12.857142857142858,36.0,61.4,716.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T21:47:00,Fresh
+583,228,17.142857142857142,36.0,61.5,721.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T21:52:00,Fresh
+593,238,18.545454545454547,36.0,61.5,726.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T21:57:00,Fresh
+601,246,25.0,36.0,61.5,731.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T22:02:00,Fresh
+618,263,57.0,36.1,61.8,736.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T22:07:00,Fresh
+638,283,64.0,36.1,61.5,741.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T22:12:00,Fresh
+625,270,62.0,36.1,61.7,746.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T22:17:00,Fresh
+594,239,31.0,36.1,61.7,751.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T22:22:00,Fresh
+582,227,23.0,36.1,61.3,756.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T22:27:00,Fresh
+566,211,19.0,36.1,62.3,761.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T22:32:00,Fresh
+563,208,3.0,36.1,62.4,766.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T22:37:00,Fresh
+567,212,1.0,36.2,62.4,771.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T22:42:00,Fresh
+576,221,1.0,36.2,62.5,776.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T22:47:00,Fresh
+577,222,-6.0,36.2,62.8,781.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T22:52:00,Fresh
+586,231,-7.0,36.2,62.7,786.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T22:57:00,Fresh
+663,308,62.0,36.2,62.8,791.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T23:02:00,Fresh
+676,321,58.0,36.2,62.6,796.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T23:07:00,Fresh
+657,302,19.0,36.2,63.0,801.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T23:12:00,Fresh
+637,282,12.0,36.2,63.3,806.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T23:17:00,Fresh
+637,282,43.0,36.2,62.8,811.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T23:22:00,Fresh
+624,269,42.0,36.2,63.1,816.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T23:27:00,Fresh
+612,257,46.0,36.2,63.1,821.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T23:32:00,Fresh
+637,282,74.0,36.2,63.4,826.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T23:37:00,Fresh
+631,276,64.0,36.2,63.7,831.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T23:42:00,Fresh
+624,269,50.357142857142854,36.2,63.5,837.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T23:48:00,Fresh
+630,275,47.14285714285714,36.2,63.4,842.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T23:53:00,Fresh
+621,266,-45.0,36.2,63.6,847.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-27T23:58:00,Fresh
+624,269,-55.714285714285715,36.2,63.7,852.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T00:03:00,Fresh
+624,269,-35.357142857142854,36.2,63.7,857.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T00:08:00,Fresh
+627,272,-10.714285714285714,36.2,64.0,862.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T00:13:00,Fresh
+637,282,0.0,36.2,63.7,867.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T00:18:00,Fresh
+631,276,7.5,36.2,64.1,872.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T00:23:00,Fresh
+639,284,28.928571428571427,36.1,63.9,877.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T00:28:00,Fresh
+624,269,-13.928571428571429,36.1,64.3,882.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T00:33:00,Fresh
+643,288,12.857142857142858,36.1,64.0,887.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T00:38:00,Fresh
+646,291,24.0,36.1,63.9,892.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T00:43:00,Fresh
+635,280,11.0,36.1,64.3,897.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T00:48:00,Fresh
+631,276,1.0,36.1,64.5,902.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T00:53:00,Fresh
+634,279,13.0,36.1,64.2,907.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T00:58:00,Fresh
+625,270,1.0,36.1,64.5,912.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T01:03:00,Fresh
+629,274,5.0,36.1,64.4,917.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T01:08:00,Fresh
+624,269,-3.0,36.1,64.2,922.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T01:13:00,Fresh
+630,275,-7.0,36.1,64.3,927.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T01:18:00,Fresh
+624,269,-7.0,36.1,64.3,932.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T01:23:00,Fresh
+624,269,-15.0,36.1,64.4,937.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T01:28:00,Fresh
+625,270,1.0,36.1,64.1,942.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T01:33:00,Fresh
+623,268,-20.0,36.1,64.1,947.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T01:38:00,Fresh
+623,268,-23.0,36.1,64.3,952.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T01:43:00,Fresh
+624,269,-11.0,36.1,63.7,957.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T01:48:00,Fresh
+621,266,-10.0,36.1,64.3,962.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T01:53:00,Fresh
+621,266,-13.0,36.1,64.4,967.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T01:58:00,Fresh
+624,269,-1.0,36.0,64.6,972.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T02:03:00,Fresh
+624,269,-5.0,36.0,64.1,977.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T02:08:00,Fresh
+621,266,-3.0,36.1,64.7,982.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T02:13:00,Fresh
+619,264,-11.0,36.1,64.8,987.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T02:18:00,Fresh
+620,265,-4.285714285714286,36.0,64.3,993.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T02:24:00,Fresh
+617,262,-8.571428571428571,36.0,64.1,998.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T02:29:00,Fresh
+621,266,-2.142857142857143,36.0,64.0,1003.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T02:34:00,Fresh
+623,268,0.0,36.0,64.3,1008.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T02:39:00,Fresh
+622,267,-2.142857142857143,36.0,64.9,1013.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T02:44:00,Fresh
+622,267,1.0714285714285714,36.0,64.4,1018.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T02:49:00,Fresh
+623,268,2.142857142857143,36.0,64.4,1023.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T02:54:00,Fresh
+623,268,-1.0714285714285714,36.0,64.5,1028.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T02:59:00,Fresh
+622,267,-2.142857142857143,36.0,64.6,1033.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T03:04:00,Fresh
+619,264,-2.142857142857143,36.0,64.2,1038.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T03:09:00,Fresh
+629,274,10.714285714285714,35.9,64.6,1043.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T03:14:00,Fresh
+617,262,-3.272727272727273,35.9,64.7,1048.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T03:19:00,Fresh
+624,269,4.0,35.9,64.4,1053.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T03:24:00,Fresh
+624,269,7.0,35.9,64.7,1058.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T03:29:00,Fresh
+625,270,4.0,35.9,64.6,1063.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T03:34:00,Fresh
+624,269,1.0,35.9,64.4,1068.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T03:39:00,Fresh
+629,274,7.0,35.9,64.5,1073.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T03:44:00,Fresh
+624,269,2.0,35.9,64.0,1078.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T03:49:00,Fresh
+624,269,1.0,35.9,64.2,1083.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T03:54:00,Fresh
+623,268,0.0,35.8,64.3,1088.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T03:59:00,Fresh
+619,264,-3.0,35.8,64.2,1093.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T04:04:00,Fresh
+624,269,5.0,35.8,64.2,1098.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T04:09:00,Fresh
+624,269,-5.0,35.8,63.9,1103.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T04:14:00,Fresh
+626,271,9.0,35.8,64.3,1108.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T04:19:00,Fresh
+623,268,-1.0,35.8,64.4,1113.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T04:24:00,Fresh
+629,274,5.0,35.8,64.2,1118.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T04:29:00,Fresh
+637,282,12.0,35.8,64.1,1123.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T04:34:00,Fresh
+624,269,0.0,35.8,64.0,1128.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T04:39:00,Fresh
+631,276,2.0,35.8,64.4,1133.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T04:44:00,Fresh
+626,271,2.0,35.8,64.3,1138.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T04:49:00,Fresh
+627,272,3.0,35.8,64.1,1143.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T04:54:00,Fresh
+634,279,11.0,35.8,64.5,1148.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T04:59:00,Fresh
+624,269,5.0,35.8,64.2,1153.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T05:04:00,Fresh
+632,277,8.0,35.7,64.0,1158.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T05:09:00,Fresh
+640,285,16.0,35.7,64.2,1163.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T05:14:00,Fresh
+631,276,5.0,35.7,64.1,1168.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T05:19:00,Fresh
+633,278,4.285714285714286,35.7,64.0,1174.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T05:25:00,Fresh
+640,285,3.2142857142857144,35.7,64.1,1179.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T05:30:00,Fresh
+653,298,31.07142857142857,35.7,64.0,1184.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T05:35:00,Fresh
+649,294,19.285714285714285,35.6,64.0,1189.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T05:40:00,Fresh
+688,333,66.42857142857143,35.6,63.9,1194.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T05:45:00,Fresh
+746,391,127.5,35.6,64.1,1199.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T05:50:00,Fresh
+749,394,123.21428571428571,35.6,64.2,1204.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T05:55:00,Fresh
+733,378,116.78571428571428,35.6,64.1,1209.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T06:00:00,Fresh
+721,366,95.35714285714286,35.6,64.1,1214.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T06:05:00,Fresh
+709,354,73.92857142857143,35.6,63.9,1219.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T06:10:00,Fresh
+694,339,67.5,35.6,64.0,1224.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T06:15:00,Fresh
+693,338,65.45454545454545,35.6,63.9,1229.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T06:20:00,Fresh
+691,336,58.0,35.6,64.2,1234.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T06:25:00,Fresh
+694,339,54.0,35.6,63.9,1239.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T06:30:00,Fresh
+687,332,34.0,35.6,63.9,1244.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T06:35:00,Fresh
+683,328,34.0,35.5,63.8,1249.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T06:40:00,Fresh
+682,327,-6.0,35.5,63.8,1254.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T06:45:00,Fresh
+670,315,-76.0,35.4,63.5,1259.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T06:50:00,Fresh
+660,305,-89.0,35.4,63.5,1264.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T06:55:00,Fresh
+653,298,-80.0,35.3,63.2,1269.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T07:00:00,Fresh
+654,299,-67.0,35.2,63.6,1274.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T07:05:00,Fresh
+656,301,-53.0,35.2,63.4,1279.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T07:10:00,Fresh
+663,308,-31.0,35.3,63.6,1284.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T07:15:00,Fresh
+672,317,-21.0,35.3,63.7,1289.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T07:20:00,Fresh
+679,324,-12.0,35.3,63.6,1294.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T07:25:00,Fresh
+681,326,-13.0,35.3,63.6,1299.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T07:30:00,Fresh
+685,330,-2.0,35.3,63.5,1304.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T07:35:00,Fresh
+684,329,1.0,35.3,63.4,1309.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T07:40:00,Fresh
+687,332,5.0,35.3,63.6,1314.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T07:45:00,Fresh
+685,330,15.0,35.3,63.4,1319.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T07:50:00,Fresh
+791,436,131.0,35.3,63.8,1324.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T07:55:00,Fresh
+832,477,179.0,35.3,64.0,1329.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T08:00:00,Fresh
+863,508,209.0,35.3,63.4,1334.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T08:05:00,Fresh
+842,487,186.0,35.3,63.2,1339.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T08:10:00,Fresh
+849,494,186.0,35.3,63.5,1344.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T08:15:00,Fresh
+877,522,205.0,35.3,63.9,1349.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T08:20:00,Fresh
+835,480,156.0,35.2,63.1,1354.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T08:25:00,Fresh
+808,453,131.78571428571428,35.0,63.1,1360.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T08:31:00,Fresh
+783,428,106.07142857142857,35.0,63.5,1365.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T08:36:00,Fresh
+786,431,106.07142857142857,34.9,63.1,1370.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T08:41:00,Fresh
+786,431,108.21428571428571,34.9,63.4,1375.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T08:46:00,Fresh
+803,448,12.857142857142858,34.9,63.4,1380.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T08:51:00,Fresh
+814,459,-19.285714285714285,34.9,63.3,1385.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T08:56:00,Fresh
+816,461,-50.357142857142854,34.9,63.3,1390.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T09:01:00,Fresh
+821,466,-22.5,35.0,63.9,1395.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T09:06:00,Fresh
+866,511,18.214285714285715,35.1,64.0,1400.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T09:11:00,Fresh
+904,549,28.928571428571427,35.2,64.0,1405.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T09:16:00,Fresh
+915,560,85.71428571428571,35.2,64.0,1410.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T09:21:00,Fresh
+930,575,133.0909090909091,35.2,64.0,1415.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T09:26:00,Fresh
+949,594,141.0,35.3,64.1,1420.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T09:31:00,Fresh
+904,549,121.0,35.5,65.3,1425.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T09:36:00,Fresh
+975,620,189.0,35.5,65.6,1430.0,pisang,0,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T09:41:00,Fresh
+1046,691,260.0,35.6,66.0,1435.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T09:46:00,Early Spoilage
+1053,698,250.0,35.6,66.2,1440.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T09:51:00,Early Spoilage
+1018,663,204.0,35.5,66.1,1445.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T09:56:00,Early Spoilage
+1057,702,241.0,35.3,66.0,1450.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T10:01:00,Early Spoilage
+1062,707,241.0,35.1,65.8,1455.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T10:06:00,Early Spoilage
+990,635,124.0,35.1,65.2,1460.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T10:11:00,Early Spoilage
+967,612,63.0,35.0,65.5,1465.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T10:16:00,Early Spoilage
+955,600,40.0,35.0,65.3,1470.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T10:21:00,Early Spoilage
+938,583,8.0,34.9,65.1,1475.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T10:26:00,Early Spoilage
+933,578,-16.0,34.9,65.0,1480.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T10:31:00,Early Spoilage
+949,594,45.0,35.0,64.8,1485.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T10:36:00,Early Spoilage
+935,580,-40.0,35.0,65.1,1490.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T10:41:00,Early Spoilage
+790,435,-256.0,35.0,64.4,1495.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T10:46:00,Early Spoilage
+831,476,-222.0,35.0,64.2,1500.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T10:51:00,Early Spoilage
+862,507,-156.0,35.1,64.2,1505.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T10:56:00,Early Spoilage
+894,539,-163.0,35.1,64.0,1510.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T11:01:00,Early Spoilage
+963,608,-99.0,35.1,63.7,1515.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T11:06:00,Early Spoilage
+962,607,-28.0,35.1,63.7,1520.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T11:11:00,Early Spoilage
+970,615,3.0,35.1,63.5,1525.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T11:16:00,Early Spoilage
+955,600,0.0,35.2,63.5,1530.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T11:21:00,Early Spoilage
+976,621,38.0,35.2,63.4,1535.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T11:26:00,Early Spoilage
+1023,668,79.28571428571428,35.2,63.3,1541.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T11:32:00,Early Spoilage
+979,624,47.14285714285714,35.2,63.1,1546.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T11:37:00,Early Spoilage
+1008,653,233.57142857142856,35.2,63.2,1551.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T11:42:00,Early Spoilage
+832,477,1.0714285714285714,35.2,63.0,1556.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T11:47:00,Early Spoilage
+825,470,-39.64285714285714,35.3,62.6,1561.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T11:52:00,Early Spoilage
+843,488,-54.64285714285714,35.3,62.8,1566.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T11:57:00,Early Spoilage
+864,509,-106.07142857142857,35.3,62.6,1571.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T12:02:00,Early Spoilage
+894,539,-72.85714285714286,35.3,62.6,1576.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T12:07:00,Early Spoilage
+973,618,3.2142857142857144,35.4,62.5,1581.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T12:12:00,Early Spoilage
+957,602,2.142857142857143,35.3,62.4,1586.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T12:17:00,Early Spoilage
+1006,651,32.14285714285714,35.4,62.4,1591.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T12:22:00,Early Spoilage
+997,642,-28.363636363636363,35.4,62.3,1596.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T12:27:00,Early Spoilage
+994,639,-29.0,35.4,62.6,1601.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T12:32:00,Early Spoilage
+993,638,14.0,35.4,62.3,1606.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T12:37:00,Early Spoilage
+987,632,-21.0,35.4,62.1,1611.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T12:42:00,Early Spoilage
+1001,646,169.0,35.5,62.1,1616.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T12:47:00,Early Spoilage
+1015,660,190.0,35.4,62.1,1621.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T12:52:00,Early Spoilage
+1007,652,164.0,35.5,61.9,1626.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T12:57:00,Early Spoilage
+990,635,126.0,35.5,61.8,1631.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T13:02:00,Early Spoilage
+1023,668,129.0,35.5,61.8,1636.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T13:07:00,Early Spoilage
+1010,655,37.0,35.5,61.6,1641.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T13:12:00,Early Spoilage
+1031,676,74.0,35.5,61.6,1646.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T13:17:00,Early Spoilage
+1075,720,69.0,35.5,61.5,1651.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T13:22:00,Early Spoilage
+1101,746,104.0,35.5,61.5,1656.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T13:27:00,Early Spoilage
+1040,685,46.0,35.5,61.4,1661.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T13:32:00,Early Spoilage
+1040,685,47.0,35.6,61.5,1666.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T13:37:00,Early Spoilage
+1010,655,23.0,35.5,61.3,1671.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T13:42:00,Early Spoilage
+1040,685,39.0,35.6,61.4,1676.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T13:47:00,Early Spoilage
+1042,687,27.0,35.6,61.3,1681.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T13:52:00,Early Spoilage
+1054,699,47.0,35.6,61.3,1686.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T13:57:00,Early Spoilage
+1020,665,30.0,35.5,61.2,1691.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T14:02:00,Early Spoilage
+1055,700,32.0,35.5,61.3,1696.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T14:07:00,Early Spoilage
+1043,688,33.0,35.6,61.4,1701.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T14:12:00,Early Spoilage
+1097,742,23.57142857142857,35.6,61.3,1707.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T14:18:00,Early Spoilage
+1110,755,9.642857142857142,35.6,61.3,1712.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T14:23:00,Early Spoilage
+1105,750,69.64285714285714,35.7,61.2,1717.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T14:28:00,Early Spoilage
+1119,764,84.64285714285714,35.7,61.2,1722.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T14:33:00,Early Spoilage
+1174,819,175.71428571428572,35.7,61.2,1727.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T14:38:00,Early Spoilage
+1168,813,137.14285714285714,35.7,61.1,1732.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T14:43:00,Early Spoilage
+1144,789,109.28571428571428,35.7,61.1,1737.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T14:48:00,Early Spoilage
+941,586,-121.07142857142857,35.7,60.9,1742.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T14:53:00,Early Spoilage
+1021,666,1.0714285714285714,35.7,60.8,1747.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T14:58:00,Early Spoilage
+1074,719,20.357142857142858,35.7,60.9,1752.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T15:03:00,Early Spoilage
+1070,715,28.928571428571427,35.7,60.8,1757.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T15:08:00,Early Spoilage
+1023,668,-80.72727272727273,35.7,60.8,1762.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T15:13:00,Early Spoilage
+1018,663,-79.0,35.7,60.7,1767.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T15:18:00,Early Spoilage
+1021,666,-89.0,35.7,60.7,1772.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T15:23:00,Early Spoilage
+1040,685,-65.0,35.8,60.6,1777.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T15:28:00,Early Spoilage
+1079,724,-40.0,35.8,60.6,1782.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T15:33:00,Early Spoilage
+1011,656,-163.0,35.9,60.4,1787.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T15:38:00,Early Spoilage
+997,642,-171.0,35.9,60.4,1792.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T15:43:00,Early Spoilage
+994,639,-150.0,35.9,60.2,1797.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T15:48:00,Early Spoilage
+998,643,57.0,35.9,60.1,1802.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T15:53:00,Early Spoilage
+1008,653,-13.0,36.0,60.2,1807.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T15:58:00,Early Spoilage
+1015,660,-59.0,36.0,60.1,1812.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T16:03:00,Early Spoilage
+1037,682,-33.0,36.0,60.1,1817.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T16:08:00,Early Spoilage
+1041,686,18.0,36.0,60.0,1822.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T16:13:00,Early Spoilage
+1059,704,41.0,36.0,60.1,1827.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T16:18:00,Early Spoilage
+1070,715,49.0,36.0,60.2,1832.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T16:23:00,Early Spoilage
+1089,734,49.0,36.0,60.2,1837.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T16:28:00,Early Spoilage
+1097,742,18.0,36.0,60.1,1842.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T16:33:00,Early Spoilage
+1141,786,130.0,36.1,60.5,1847.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T16:38:00,Early Spoilage
+1133,778,148.92857142857142,36.1,60.2,1853.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T16:44:00,Early Spoilage
+1118,763,128.57142857142856,36.0,60.1,1858.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T16:49:00,Early Spoilage
+1136,781,137.14285714285714,36.0,60.0,1863.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T16:54:00,Early Spoilage
+1136,781,129.64285714285714,36.1,60.1,1868.0,pisang,1,pisang/fruit_classified_labelled.csv/cycle_1,fruit_classified_labelled.csv,1,2025-09-28T16:59:00,Early Spoilage
+650,8,8.0,34.3,74.7,60.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-23T23:30:00,Fresh
+665,23,53.684210526315795,34.2,75.0,77.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-23T23:47:00,Fresh
+679,37,83.15789473684211,34.4,74.7,87.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-23T23:57:00,Fresh
+752,110,145.26315789473685,34.4,74.5,92.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T00:02:00,Fresh
+843,201,196.8421052631579,34.2,75.1,102.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T00:12:00,Fresh
+752,110,97.6271186440678,34.2,75.0,104.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T00:14:00,Fresh
+745,103,103.72881355932203,34.4,75.0,109.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T00:19:00,Fresh
+922,280,276.6101694915254,34.6,75.1,119.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T00:29:00,Fresh
+958,316,374.0425531914894,34.7,74.7,124.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T00:34:00,Fresh
+999,357,385.38461538461536,34.8,74.7,129.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T00:39:00,Fresh
+1036,394,390.5263157894737,34.9,74.6,134.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T00:44:00,Fresh
+1053,411,431.53846153846155,34.9,74.3,139.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T00:49:00,Fresh
+1060,418,401.0526315789474,35.0,74.5,144.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T00:54:00,Fresh
+1077,435,342.10526315789474,35.0,74.6,149.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T00:59:00,Fresh
+1095,453,265.2631578947369,35.1,74.6,159.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T01:09:00,Fresh
+1099,457,347.0,35.1,74.6,164.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T01:14:00,Fresh
+1104,462,359.0,35.1,74.7,169.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T01:19:00,Fresh
+1104,462,198.54545454545456,35.1,74.6,174.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T01:24:00,Fresh
+1110,468,188.0,35.1,74.8,179.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T01:29:00,Fresh
+1116,474,158.0,35.1,74.7,184.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T01:34:00,Fresh
+1115,473,116.0,35.2,74.8,189.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T01:39:00,Fresh
+1134,492,79.28571428571428,35.1,75.1,200.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T01:50:00,Fresh
+1136,494,63.214285714285715,35.1,75.1,205.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T01:55:00,Fresh
+1135,493,47.05882352941177,35.2,75.1,210.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T02:00:00,Fresh
+1139,497,47.14285714285714,35.1,75.2,215.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T02:05:00,Fresh
+1149,507,53.57142857142857,35.1,75.3,220.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T02:10:00,Fresh
+1146,504,45.0,35.1,75.2,225.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T02:15:00,Fresh
+1172,530,72.85714285714286,35.2,75.3,230.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T02:20:00,Fresh
+1158,516,51.42857142857143,35.2,75.3,235.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T02:25:00,Fresh
+1157,515,43.92857142857143,35.2,75.3,240.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T02:30:00,Fresh
+1169,527,57.857142857142854,35.2,75.3,245.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T02:35:00,Fresh
+1175,533,49.199999999999996,35.2,75.4,250.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T02:40:00,Fresh
+1186,544,56.72727272727273,35.2,75.4,255.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T02:45:00,Fresh
+1191,549,57.0,35.2,75.5,260.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T02:50:00,Fresh
+1185,543,49.0,35.2,75.4,265.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T02:55:00,Fresh
+1182,540,47.0,35.2,75.6,270.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T03:00:00,Fresh
+1186,544,47.0,35.2,75.5,275.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T03:05:00,Fresh
+1180,538,31.0,35.2,75.6,280.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T03:10:00,Fresh
+1174,532,28.0,35.2,75.8,285.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T03:15:00,Fresh
+1195,553,23.0,35.1,74.9,290.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T03:20:00,Fresh
+1207,565,49.0,34.9,75.3,295.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T03:25:00,Fresh
+1227,585,70.0,34.9,75.3,300.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T03:30:00,Fresh
+1255,613,86.0,35.0,75.1,305.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T03:35:00,Fresh
+1183,541,8.0,35.0,75.0,310.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T03:40:00,Fresh
+1158,516,-28.0,34.9,75.1,315.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T03:45:00,Fresh
+1162,520,-29.0,34.9,75.0,320.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T03:50:00,Fresh
+1121,479,-64.0,34.9,75.1,325.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T03:55:00,Fresh
+1072,430,-110.0,34.9,75.0,330.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T04:00:00,Fresh
+1054,412,-132.0,34.8,74.9,335.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T04:05:00,Fresh
+1017,375,-163.0,34.8,74.7,340.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T04:10:00,Fresh
+1014,372,-193.92857142857142,34.8,74.7,346.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T04:16:00,Fresh
+1002,360,-219.64285714285714,34.8,74.6,351.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T04:21:00,Fresh
+989,347,-255.0,34.8,74.5,356.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T04:26:00,Fresh
+975,333,-300.0,34.8,74.5,361.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T04:31:00,Fresh
+971,329,-227.14285714285714,34.8,74.4,366.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T04:36:00,Fresh
+959,317,-213.21428571428572,34.8,74.2,371.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T04:41:00,Fresh
+954,312,-222.85714285714286,34.7,74.1,376.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T04:46:00,Fresh
+950,308,-183.21428571428572,34.7,74.1,381.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T04:51:00,Fresh
+943,301,-138.21428571428572,34.7,74.0,386.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T04:56:00,Fresh
+945,303,-116.78571428571428,34.7,73.9,391.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T05:01:00,Fresh
+929,287,-94.28571428571428,34.7,73.8,396.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T05:06:00,Fresh
+932,290,-89.45454545454545,34.7,73.7,401.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T05:11:00,Fresh
+927,285,-87.0,34.7,73.6,406.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T05:16:00,Fresh
+926,284,-76.0,34.7,73.5,411.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T05:21:00,Fresh
+930,288,-59.0,34.7,73.1,416.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T05:26:00,Fresh
+916,274,-59.0,34.6,73.2,421.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T05:31:00,Fresh
+915,273,-56.0,34.6,73.2,426.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T05:36:00,Fresh
+912,270,-47.0,34.6,72.9,431.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T05:41:00,Fresh
+919,277,-35.0,34.6,72.9,436.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T05:46:00,Fresh
+942,300,-8.0,34.6,72.9,441.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T05:51:00,Fresh
+960,318,17.0,34.6,72.7,446.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T05:56:00,Fresh
+962,320,17.0,34.6,72.6,451.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T06:01:00,Fresh
+950,308,21.0,34.6,72.6,456.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T06:06:00,Fresh
+944,302,12.0,34.6,72.5,461.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T06:11:00,Fresh
+941,299,14.0,34.6,72.4,466.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T06:16:00,Fresh
+944,302,18.0,34.6,72.4,471.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T06:21:00,Fresh
+969,327,39.0,34.6,72.1,476.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T06:26:00,Fresh
+982,340,66.0,34.4,71.2,481.0,paneer,0,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T06:31:00,Fresh
+986,344,71.0,34.2,71.2,486.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T06:36:00,Early Spoilage
+944,302,32.0,34.1,71.1,491.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T06:41:00,Early Spoilage
+946,304,27.0,34.1,70.7,496.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T06:46:00,Early Spoilage
+969,327,27.0,34.1,70.8,501.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T06:51:00,Early Spoilage
+999,357,39.0,34.1,70.7,506.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T06:56:00,Early Spoilage
+1004,362,42.0,34.1,70.4,511.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T07:01:00,Early Spoilage
+993,351,52.5,34.0,70.4,517.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T07:07:00,Early Spoilage
+981,339,42.857142857142854,34.0,70.4,522.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T07:12:00,Early Spoilage
+955,313,11.785714285714285,34.0,70.1,527.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T07:17:00,Early Spoilage
+950,308,-20.357142857142858,33.9,70.4,532.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T07:22:00,Early Spoilage
+949,307,-35.357142857142854,33.9,70.4,537.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T07:27:00,Early Spoilage
+948,306,-40.714285714285715,33.9,70.4,542.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T07:32:00,Early Spoilage
+934,292,-10.714285714285714,33.9,70.0,547.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T07:37:00,Early Spoilage
+915,273,-33.214285714285715,33.8,70.0,552.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T07:42:00,Early Spoilage
+902,260,-71.78571428571428,33.8,69.7,557.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T07:47:00,Early Spoilage
+910,268,-95.35714285714286,33.8,69.8,562.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T07:52:00,Early Spoilage
+912,270,-98.57142857142857,33.9,69.7,567.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T07:57:00,Early Spoilage
+899,257,-102.54545454545455,33.9,69.6,572.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T08:02:00,Early Spoilage
+897,255,-96.0,33.9,69.5,577.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T08:07:00,Early Spoilage
+903,261,-78.0,33.8,69.4,582.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T08:12:00,Early Spoilage
+893,251,-62.0,33.8,69.3,587.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T08:17:00,Early Spoilage
+884,242,-66.0,33.8,69.2,592.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T08:22:00,Early Spoilage
+879,237,-70.0,33.8,69.1,597.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T08:27:00,Early Spoilage
+883,241,-65.0,33.8,69.0,602.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T08:32:00,Early Spoilage
+896,254,-38.0,33.9,68.9,607.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T08:37:00,Early Spoilage
+926,284,11.0,33.9,69.0,612.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T08:42:00,Early Spoilage
+956,314,54.0,33.9,69.0,617.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T08:47:00,Early Spoilage
+968,326,58.0,33.9,68.9,622.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T08:52:00,Early Spoilage
+976,334,64.0,33.9,68.8,627.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T08:57:00,Early Spoilage
+1008,366,109.0,33.9,68.8,632.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T09:02:00,Early Spoilage
+1004,362,108.21428571428571,33.9,68.6,638.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T09:08:00,Early Spoilage
+970,328,82.5,33.9,68.6,643.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T09:13:00,Early Spoilage
+991,349,114.64285714285714,33.9,68.7,648.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T09:18:00,Early Spoilage
+966,324,93.21428571428571,33.8,68.7,653.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T09:23:00,Early Spoilage
+944,302,65.35714285714286,33.9,68.5,658.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T09:28:00,Early Spoilage
+928,286,34.285714285714285,33.9,68.4,663.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T09:33:00,Early Spoilage
+909,267,-18.214285714285715,33.9,68.3,668.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T09:38:00,Early Spoilage
+896,254,-64.28571428571428,33.9,68.4,673.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T09:43:00,Early Spoilage
+899,257,-73.92857142857143,33.9,68.2,678.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T09:48:00,Early Spoilage
+906,264,-75.0,33.9,68.4,683.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T09:53:00,Early Spoilage
+909,267,-106.07142857142857,33.9,68.4,688.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T09:58:00,Early Spoilage
+904,262,-109.0909090909091,34.0,68.4,693.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T10:03:00,Early Spoilage
+902,260,-102.0,34.0,68.3,698.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T10:08:00,Early Spoilage
+910,268,-60.0,33.9,68.3,703.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T10:13:00,Early Spoilage
+929,287,-62.0,34.0,68.1,708.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T10:18:00,Early Spoilage
+967,325,1.0,34.0,68.0,713.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T10:23:00,Early Spoilage
+981,339,37.0,33.9,68.0,718.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T10:28:00,Early Spoilage
+1008,366,80.0,33.9,68.0,723.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T10:33:00,Early Spoilage
+1006,364,97.0,33.9,67.8,728.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T10:38:00,Early Spoilage
+998,356,102.0,33.9,67.8,733.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T10:43:00,Early Spoilage
+977,335,78.0,33.9,67.8,738.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T10:48:00,Early Spoilage
+974,332,68.0,34.0,67.5,743.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T10:53:00,Early Spoilage
+966,324,57.0,34.0,67.6,748.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T10:58:00,Early Spoilage
+974,332,77.14285714285714,34.0,67.5,754.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T11:04:00,Early Spoilage
+983,341,57.857142857142854,34.1,67.3,764.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T11:14:00,Early Spoilage
+995,353,30.0,34.1,67.4,769.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T11:19:00,Early Spoilage
+996,354,16.07142857142857,34.1,67.3,774.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T11:24:00,Early Spoilage
+989,347,-20.357142857142858,34.2,67.3,779.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T11:29:00,Early Spoilage
+986,344,-21.428571428571427,34.2,67.2,784.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T11:34:00,Early Spoilage
+981,339,-18.214285714285715,34.2,66.9,789.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T11:39:00,Early Spoilage
+975,333,-2.142857142857143,34.3,66.7,794.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T11:44:00,Early Spoilage
+975,333,1.0714285714285714,34.3,66.9,799.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T11:49:00,Early Spoilage
+955,313,-11.785714285714285,34.3,66.6,804.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T11:54:00,Early Spoilage
+933,291,-44.72727272727273,34.3,66.6,809.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T11:59:00,Early Spoilage
+912,270,-62.0,34.3,66.5,814.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T12:04:00,Early Spoilage
+919,277,-69.81818181818183,34.4,66.5,819.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T12:09:00,Early Spoilage
+939,297,-44.0,34.4,66.4,824.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T12:14:00,Early Spoilage
+937,295,-58.0,34.4,66.3,829.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T12:19:00,Early Spoilage
+923,281,-73.0,34.4,66.1,834.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T12:24:00,Early Spoilage
+911,269,-78.0,34.4,66.2,839.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T12:29:00,Early Spoilage
+897,255,-89.0,34.4,66.0,844.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T12:34:00,Early Spoilage
+912,270,-69.0,34.5,66.3,849.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T12:39:00,Early Spoilage
+919,277,-56.0,34.5,66.4,854.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T12:44:00,Early Spoilage
+913,271,-62.0,34.5,66.4,859.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T12:49:00,Early Spoilage
+917,275,-38.0,34.5,66.4,864.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T12:54:00,Early Spoilage
+911,269,-22.0,34.5,65.9,869.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T12:59:00,Early Spoilage
+898,256,-14.0,34.5,65.5,874.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T13:04:00,Early Spoilage
+903,261,-16.0,34.5,65.3,879.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T13:09:00,Early Spoilage
+924,282,-15.0,34.5,65.7,884.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T13:14:00,Early Spoilage
+933,291,10.714285714285714,34.5,65.7,890.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T13:20:00,Early Spoilage
+946,304,37.5,34.5,65.7,895.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T13:25:00,Early Spoilage
+954,312,61.07142857142857,34.6,65.7,900.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T13:30:00,Early Spoilage
+970,328,62.14285714285714,34.6,65.6,905.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T13:35:00,Early Spoilage
+977,335,62.14285714285714,34.6,65.6,910.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T13:40:00,Early Spoilage
+1021,379,115.71428571428571,34.5,65.6,915.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T13:45:00,Early Spoilage
+1023,381,113.57142857142857,34.5,65.5,920.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T13:50:00,Early Spoilage
+978,336,71.78571428571428,34.5,64.7,925.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T13:55:00,Early Spoilage
+946,304,51.42857142857143,34.4,64.4,930.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T14:00:00,Early Spoilage
+939,297,38.57142857142857,34.4,64.4,935.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T14:05:00,Early Spoilage
+926,284,2.142857142857143,34.4,64.3,940.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T14:10:00,Early Spoilage
+913,271,-21.81818181818182,34.4,64.2,945.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T14:15:00,Early Spoilage
+912,270,-21.0,34.5,64.1,950.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T14:20:00,Early Spoilage
+910,268,-36.0,34.5,63.9,955.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T14:25:00,Early Spoilage
+899,257,-55.0,34.5,63.7,960.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T14:30:00,Early Spoilage
+897,255,-73.0,34.6,63.6,965.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T14:35:00,Early Spoilage
+891,249,-86.0,34.6,63.4,970.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T14:40:00,Spoiled
+890,248,-131.0,34.6,63.2,975.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T14:45:00,Spoiled
+884,242,-139.0,34.6,63.0,980.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T14:50:00,Spoiled
+878,236,-100.0,34.7,62.7,985.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T14:55:00,Spoiled
+876,234,-70.0,34.7,62.5,990.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T15:00:00,Spoiled
+875,233,-64.0,34.7,62.6,995.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T15:05:00,Spoiled
+870,228,-56.0,34.7,62.4,1000.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T15:10:00,Spoiled
+870,228,-43.0,34.7,62.1,1005.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T15:15:00,Spoiled
+896,254,-16.0,34.7,62.1,1010.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T15:20:00,Spoiled
+887,245,-23.0,34.7,61.8,1015.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T15:25:00,Spoiled
+894,252,-5.0,34.7,61.6,1020.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T15:30:00,Spoiled
+869,227,-28.0,34.7,61.7,1025.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T15:35:00,Spoiled
+864,222,-27.0,34.7,61.7,1030.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T15:40:00,Spoiled
+877,235,-13.0,34.7,61.6,1035.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T15:45:00,Spoiled
+873,231,-5.357142857142857,34.7,61.6,1041.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T15:51:00,Spoiled
+878,236,2.142857142857143,34.8,61.5,1046.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T15:56:00,Spoiled
+873,231,-2.142857142857143,34.8,61.6,1051.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T16:01:00,Spoiled
+867,225,-3.2142857142857144,34.8,61.5,1056.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T16:06:00,Spoiled
+894,252,25.714285714285715,34.8,61.7,1061.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T16:11:00,Spoiled
+912,270,17.142857142857142,34.9,61.8,1066.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T16:16:00,Spoiled
+899,257,12.857142857142858,34.9,61.6,1071.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T16:21:00,Spoiled
+906,264,12.857142857142858,34.8,61.3,1076.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T16:26:00,Spoiled
+921,279,55.714285714285715,34.8,61.3,1081.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T16:31:00,Spoiled
+893,251,31.07142857142857,34.8,61.0,1086.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T16:36:00,Spoiled
+885,243,8.571428571428571,34.8,61.2,1091.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T16:41:00,Spoiled
+893,251,21.81818181818182,34.8,61.1,1096.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T16:46:00,Spoiled
+880,238,7.0,34.8,61.0,1101.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T16:51:00,Spoiled
+886,244,13.0,34.8,61.0,1111.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T17:01:00,Spoiled
+894,252,27.0,34.7,60.9,1116.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T17:06:00,Spoiled
+881,239,-31.0,34.8,61.0,1126.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T17:16:00,Spoiled
+879,237,-20.0,34.8,61.0,1131.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T17:21:00,Spoiled
+861,219,-45.0,34.8,61.0,1136.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T17:26:00,Spoiled
+852,210,-69.0,34.8,60.9,1141.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T17:31:00,Spoiled
+848,206,-45.0,34.8,60.8,1146.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T17:36:00,Spoiled
+848,206,-37.0,34.8,60.8,1151.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T17:41:00,Spoiled
+865,223,-28.0,34.8,61.1,1156.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T17:46:00,Spoiled
+875,233,-5.0,34.8,61.1,1161.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T17:51:00,Spoiled
+880,238,-6.428571428571429,34.9,61.1,1167.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T17:57:00,Spoiled
+902,260,8.571428571428571,34.9,61.1,1172.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T18:02:00,Spoiled
+918,276,43.529411764705884,34.9,61.2,1177.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T18:07:00,Spoiled
+900,258,20.357142857142858,34.9,61.2,1182.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T18:12:00,Spoiled
+907,265,30.0,34.9,61.2,1187.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T18:17:00,Spoiled
+903,261,45.0,34.9,61.3,1192.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T18:22:00,Spoiled
+922,280,75.0,34.9,61.3,1197.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T18:27:00,Spoiled
+938,296,96.42857142857143,34.9,61.3,1202.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T18:32:00,Spoiled
+947,305,106.07142857142857,34.9,61.3,1207.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T18:37:00,Spoiled
+961,319,102.85714285714286,34.9,61.3,1212.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T18:42:00,Spoiled
+1008,366,142.5,35.0,61.4,1217.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T18:47:00,Spoiled
+1010,368,141.8181818181818,35.0,61.2,1222.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T18:52:00,Spoiled
+1010,368,130.0,35.0,61.2,1227.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T18:57:00,Spoiled
+987,345,85.0,35.0,61.2,1232.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T19:02:00,Spoiled
+964,322,46.0,35.0,61.2,1237.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T19:07:00,Spoiled
+982,340,82.0,35.0,61.1,1242.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T19:12:00,Spoiled
+973,331,66.0,35.0,61.2,1247.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T19:17:00,Spoiled
+991,349,88.0,35.0,61.3,1252.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T19:22:00,Spoiled
+999,357,77.0,34.9,61.3,1257.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T19:27:00,Spoiled
+1006,364,68.0,35.0,61.4,1262.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T19:32:00,Spoiled
+1009,367,62.0,35.0,61.5,1267.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T19:37:00,Spoiled
+1011,369,50.0,35.0,61.5,1272.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T19:42:00,Spoiled
+1004,362,-4.0,35.0,61.6,1277.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T19:47:00,Spoiled
+1003,361,-7.0,35.0,61.6,1282.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T19:52:00,Spoiled
+991,349,-19.0,35.0,61.6,1287.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T19:57:00,Spoiled
+982,340,-5.0,35.0,61.7,1292.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T20:02:00,Spoiled
+995,353,31.0,35.0,61.6,1297.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T20:07:00,Spoiled
+990,348,8.0,35.0,61.6,1302.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T20:12:00,Spoiled
+987,345,14.0,35.0,61.6,1307.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T20:17:00,Spoiled
+981,339,-10.0,35.0,61.7,1312.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T20:22:00,Spoiled
+992,350,-7.0,35.0,61.7,1317.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T20:27:00,Spoiled
+985,343,-21.0,35.0,61.7,1322.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T20:32:00,Spoiled
+995,353,-17.142857142857142,35.0,61.7,1328.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T20:38:00,Spoiled
+994,352,-10.714285714285714,35.0,61.6,1333.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T20:43:00,Spoiled
+984,342,-20.357142857142858,35.0,61.6,1338.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T20:48:00,Spoiled
+999,357,8.571428571428571,35.0,61.6,1343.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T20:53:00,Spoiled
+994,352,12.857142857142858,35.0,61.7,1348.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T20:58:00,Spoiled
+991,349,-4.285714285714286,35.0,61.7,1353.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T21:03:00,Spoiled
+986,344,-4.285714285714286,35.0,61.7,1358.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T21:08:00,Spoiled
+985,343,-2.142857142857143,35.0,61.8,1363.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T21:13:00,Spoiled
+989,347,-3.2142857142857144,35.1,61.8,1373.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T21:23:00,Spoiled
+991,349,6.428571428571429,35.1,61.8,1378.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T21:28:00,Spoiled
+996,354,1.090909090909091,35.2,61.8,1383.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T21:33:00,Spoiled
+1001,359,6.0,35.2,61.7,1388.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T21:38:00,Spoiled
+990,348,-4.0,35.1,61.6,1393.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T21:43:00,Spoiled
+979,337,-5.0,35.0,61.6,1398.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T21:48:00,Spoiled
+995,353,-4.0,35.0,61.6,1403.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T21:53:00,Spoiled
+1008,366,14.0,35.0,61.6,1408.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T21:58:00,Spoiled
+1017,375,26.0,35.0,61.6,1413.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T22:03:00,Spoiled
+1010,368,24.0,35.0,61.7,1418.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T22:08:00,Spoiled
+1007,365,22.0,35.0,61.6,1423.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T22:13:00,Spoiled
+997,355,8.727272727272728,35.0,61.6,1428.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T22:18:00,Spoiled
+1020,378,31.0,35.1,61.9,1433.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T22:23:00,Spoiled
+1023,381,32.0,35.1,62.0,1438.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T22:28:00,Spoiled
+1043,401,45.0,35.2,62.1,1444.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T22:34:00,Spoiled
+1050,408,64.28571428571428,35.3,62.1,1449.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T22:39:00,Spoiled
+1056,414,82.5,35.3,62.2,1454.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T22:44:00,Late Spoilage
+1057,415,66.42857142857143,35.3,62.2,1459.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T22:49:00,Late Spoilage
+1125,483,125.35714285714286,35.4,62.3,1464.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T22:54:00,Late Spoilage
+1145,503,137.14285714285714,35.4,62.4,1469.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T22:59:00,Late Spoilage
+1138,496,137.14285714285714,35.4,62.5,1474.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T23:04:00,Late Spoilage
+1143,501,145.71428571428572,35.4,62.6,1479.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T23:09:00,Late Spoilage
+1151,509,165.0,35.4,62.7,1484.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T23:14:00,Late Spoilage
+1149,507,138.21428571428572,35.4,62.8,1489.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T23:19:00,Late Spoilage
+1143,501,128.57142857142856,35.4,62.9,1494.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T23:24:00,Late Spoilage
+1146,504,112.36363636363637,35.4,63.0,1499.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T23:29:00,Late Spoilage
+1136,494,93.0,35.4,63.1,1504.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T23:34:00,Late Spoilage
+1137,495,87.0,35.4,63.0,1509.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T23:39:00,Late Spoilage
+1119,477,63.0,35.3,63.0,1514.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T23:44:00,Late Spoilage
+1135,493,78.0,35.3,63.3,1519.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T23:49:00,Late Spoilage
+1140,498,15.0,35.3,63.4,1524.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T23:54:00,Late Spoilage
+1141,499,-4.0,35.3,63.4,1529.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-24T23:59:00,Late Spoilage
+1138,496,-5.0,35.4,63.5,1539.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T00:09:00,Late Spoilage
+1143,501,-8.0,35.4,63.6,1544.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T00:14:00,Late Spoilage
+1139,497,-10.0,35.4,63.7,1549.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T00:19:00,Late Spoilage
+1134,492,-9.0,35.4,63.7,1554.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T00:24:00,Late Spoilage
+1130,488,-16.0,35.4,63.8,1559.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T00:29:00,Late Spoilage
+1129,487,-7.0,35.4,63.7,1564.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T00:34:00,Late Spoilage
+1132,490,-5.0,35.4,63.9,1569.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T00:39:00,Late Spoilage
+1121,479,-15.0,35.4,63.9,1575.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T00:45:00,Late Spoilage
+1114,472,-27.857142857142858,35.4,63.9,1580.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T00:50:00,Late Spoilage
+1118,476,-24.642857142857142,35.3,64.0,1585.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T00:55:00,Late Spoilage
+1157,515,22.35294117647059,35.3,64.1,1590.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T01:00:00,Late Spoilage
+1163,521,26.785714285714285,35.3,64.1,1595.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T01:05:00,Late Spoilage
+1166,524,24.642857142857142,35.3,64.1,1600.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T01:10:00,Late Spoilage
+1187,545,51.42857142857143,35.3,64.1,1605.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T01:15:00,Late Spoilage
+1141,499,7.5,35.2,64.1,1610.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T01:20:00,Late Spoilage
+1150,508,21.428571428571427,35.2,64.1,1615.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T01:25:00,Late Spoilage
+1182,540,56.785714285714285,35.2,64.1,1620.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T01:30:00,Late Spoilage
+1179,537,50.357142857142854,35.2,64.1,1625.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T01:35:00,Late Spoilage
+1180,538,64.36363636363636,35.2,64.1,1630.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T01:40:00,Late Spoilage
+1147,505,26.0,35.2,64.1,1635.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T01:45:00,Late Spoilage
+1141,499,27.0,35.2,64.1,1640.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T01:50:00,Late Spoilage
+1136,494,18.0,35.2,64.1,1645.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T01:55:00,Late Spoilage
+1152,510,-5.0,35.2,64.1,1650.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T02:00:00,Late Spoilage
+1157,515,-6.0,35.2,64.0,1655.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T02:05:00,Late Spoilage
+1154,512,-12.0,35.2,64.1,1660.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T02:10:00,Late Spoilage
+1150,508,-37.0,35.2,64.1,1665.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T02:15:00,Late Spoilage
+1150,508,9.0,35.2,64.1,1670.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T02:20:00,Late Spoilage
+1156,514,6.0,35.2,64.1,1675.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T02:25:00,Late Spoilage
+1149,507,-33.0,35.2,64.1,1680.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T02:30:00,Late Spoilage
+1152,510,-27.0,35.2,64.1,1685.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T02:35:00,Late Spoilage
+1159,517,-21.0,35.2,64.1,1690.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T02:40:00,Late Spoilage
+1159,517,12.0,35.2,64.1,1695.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T02:45:00,Late Spoilage
+1159,517,18.0,35.2,64.0,1700.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T02:50:00,Late Spoilage
+1158,516,22.0,35.2,64.1,1705.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T02:55:00,Late Spoilage
+1154,512,2.0,35.1,64.0,1710.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T03:00:00,Late Spoilage
+1136,494,-21.0,35.1,64.0,1715.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T03:05:00,Late Spoilage
+1143,501,-7.5,35.1,64.0,1721.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T03:11:00,Late Spoilage
+1133,491,-18.214285714285715,35.1,64.0,1726.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T03:16:00,Late Spoilage
+1138,496,-19.285714285714285,35.2,63.9,1731.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T03:21:00,Late Spoilage
+1139,497,-10.714285714285714,35.1,64.0,1736.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T03:26:00,Late Spoilage
+1141,499,-11.785714285714285,35.1,64.0,1741.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T03:31:00,Late Spoilage
+1136,494,-24.642857142857142,35.1,63.9,1746.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T03:36:00,Late Spoilage
+1141,499,-19.285714285714285,35.1,63.9,1751.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T03:41:00,Late Spoilage
+1149,507,-10.714285714285714,35.1,63.9,1756.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T03:46:00,Late Spoilage
+1152,510,-6.428571428571429,35.1,63.9,1761.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T03:51:00,Late Spoilage
+1165,523,11.785714285714285,35.1,63.9,1766.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T03:56:00,Late Spoilage
+1152,510,17.142857142857142,35.1,63.9,1771.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T04:01:00,Late Spoilage
+1168,526,27.272727272727273,35.1,63.9,1776.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T04:06:00,Late Spoilage
+1168,526,25.0,35.1,63.9,1781.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T04:11:00,Late Spoilage
+1152,510,19.0,35.1,63.9,1786.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T04:16:00,Late Spoilage
+1168,526,30.0,35.1,63.9,1791.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T04:21:00,Late Spoilage
+1171,529,32.0,35.0,63.9,1796.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T04:26:00,Late Spoilage
+1171,529,30.0,35.0,64.0,1801.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T04:31:00,Late Spoilage
+1173,531,37.0,35.0,64.0,1806.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T04:36:00,Late Spoilage
+1186,544,45.0,35.0,64.1,1811.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T04:41:00,Late Spoilage
+1186,544,37.0,35.0,64.1,1816.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T04:46:00,Late Spoilage
+1195,553,43.0,35.0,64.1,1821.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T04:51:00,Late Spoilage
+1169,527,4.0,35.1,64.1,1826.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T04:56:00,Late Spoilage
+1213,571,61.0,35.0,64.1,1831.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T05:01:00,Late Spoilage
+1216,574,48.0,35.1,64.1,1836.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T05:06:00,Late Spoilage
+1200,558,32.0,35.1,64.1,1841.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T05:11:00,Late Spoilage
+1155,513,3.0,35.0,63.5,1846.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T05:16:00,Late Spoilage
+1127,485,-41.0,34.9,63.3,1851.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T05:21:00,Late Spoilage
+1108,466,-63.0,34.8,63.5,1856.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T05:26:00,Late Spoilage
+1088,446,-91.07142857142857,34.7,63.5,1862.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T05:32:00,Late Spoilage
+1093,451,-99.64285714285714,34.6,63.6,1867.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T05:37:00,Late Spoilage
+1061,419,-133.92857142857142,34.6,63.7,1872.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T05:42:00,Late Spoilage
+1069,427,-135.0,34.6,63.6,1877.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T05:47:00,Late Spoilage
+1072,430,-103.92857142857143,34.5,63.7,1882.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T05:52:00,Late Spoilage
+1087,445,-135.0,34.4,63.7,1887.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T05:57:00,Late Spoilage
+1091,449,-133.92857142857142,34.4,63.8,1892.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T06:02:00,Late Spoilage
+1099,457,-108.21428571428571,34.4,63.8,1897.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T06:07:00,Late Spoilage
+1109,467,-49.285714285714285,34.3,63.8,1902.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T06:12:00,Late Spoilage
+1126,484,-1.0714285714285714,34.3,63.8,1907.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T06:17:00,Late Spoilage
+1118,476,10.714285714285714,34.3,63.8,1912.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T06:22:00,Late Spoilage
+1120,478,34.909090909090914,34.2,63.9,1917.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T06:27:00,Late Spoilage
+1111,469,23.0,34.2,63.9,1922.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T06:32:00,Late Spoilage
+1127,485,34.0,34.2,64.0,1927.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T06:37:00,Late Spoilage
+1127,485,66.0,34.2,64.1,1932.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T06:42:00,Late Spoilage
+1115,473,46.0,34.2,64.1,1937.0,paneer,1,paneer/Dairy_data_labelled.csv/cycle_1,Dairy_data_labelled.csv,1,2025-09-25T06:47:00,Late Spoilage
