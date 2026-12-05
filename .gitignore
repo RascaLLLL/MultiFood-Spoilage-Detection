@@ -5,3 +5,6 @@ __pycache__/
 .env
 .env.*
 *.pyc
+data/api_history.sqlite3
+data/api_history.sqlite3-shm
+data/api_history.sqlite3-wal
